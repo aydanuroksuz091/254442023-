@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1220"><meta name="description" content="Kamera ile optik cevap formu okuma ve değerlendirme PWA uygulaması">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icons/icon-192.png"><link rel="stylesheet" href="css/style.css">
+<title>OMR Optik Form Okuyucu</title>
+</head>
+<body>
+<div id="desktop-view" class="desktop-view">
+ <div class="desktop-card"><h1>📄 OMR Optik Form Okuyucu</h1><p>Diğer işlemlerin yapılabilmesi için uygulamanın mobil cihazdan açılması gerekir.</p><a class="btn primary" href="form.html" target="_blank">Standart optik formu yazdır</a><br><br><a class="btn secondary" href="test-forms.html" target="_blank">Örnek test formlarını yazdır</a></div>
+</div>
+<div id="mobile-app" hidden>
+ <header><h1>📄 OMR Optik Form Okuyucu</h1><p>25 soru · 5 seçenek · 9 haneli numara</p></header>
+ <div class="verify"><label><input id="three-step-toggle" type="checkbox" checked> <b>ÜÇ AŞAMALI DOĞRULAMA</b></label><span>Varsayılan açık</span></div>
+ <nav class="tabs"><button class="tab active" data-tab="anahtar">🔑 Anahtar</button><button class="tab" data-tab="tarama">📷 Öğrenci Tarama</button><button class="tab" data-tab="sonuclar">📊 Sonuçlar</button></nav>
+ <main><section id="tab-anahtar" class="tab-content active"></section><section id="tab-tarama" class="tab-content"></section><section id="tab-sonuclar" class="tab-content"></section></main>
+</div>
+<div id="popup-layer" aria-live="polite"></div>
+<script src="js/storage.js"></script><script src="js/sheet.js"></script><script src="js/image-process.js"></script><script src="js/camera.js"></script><script src="js/app.js"></script><script src="js/export.js"></script>
+<script>if('serviceWorker' in navigator && location.protocol.startsWith('http')) addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(console.error));</script>
+</body></html>

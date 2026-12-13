@@ -1,0 +1,244 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Standart Optik Test Formları</title><style>
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #555;
+    color: #111;
+  }
+
+  .no-print {
+    max-width: 760px;
+    margin: 16px auto;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    color: #eef4ff;
+    background: #0b1220;
+  }
+
+  .no-print h2 {
+    margin: 0 0 8px;
+    color: #4ade80;
+  }
+
+  .no-print p {
+    margin: 7px 0;
+    line-height: 1.45;
+  }
+
+  .no-print button {
+    padding: 12px 22px;
+    margin-top: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #4ade80;
+    border: 0;
+    border-radius: 8px;
+  }
+
+  .page {
+    width: 210mm;
+    height: 297mm;
+    margin: 0 auto 18px;
+    background: #fff;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 10px #2228;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .marker {
+    position: absolute;
+    width: 15mm;
+    height: 15mm;
+    background: #fff;
+    border: 2.8mm solid #000;
+    transform: translate(-50%,-50%);
+  }
+
+  .marker.tl {
+    left: 17.5mm;
+    top: 17.5mm;
+  }
+
+  .marker.tr {
+    left: 192.5mm;
+    top: 17.5mm;
+  }
+
+  .marker.bl {
+    left: 17.5mm;
+    top: 279.5mm;
+  }
+
+  .marker.br {
+    left: 192.5mm;
+    top: 279.5mm;
+    width: 15mm;
+    height: 15mm;
+    border: 2.8mm solid #000;
+    border-radius: 50%;
+    background: #fff;
+  }
+
+  .header {
+    position: absolute;
+    top: 22mm;
+    left: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  .header h1 {
+    margin: 0;
+    font-size: 16pt;
+    letter-spacing: 1px;
+  }
+
+  .header p {
+    margin: 2mm 0 0;
+    font-size: 8.5pt;
+    color: #333;
+  }
+
+  .info-label {
+    position: absolute;
+    font-size: 10pt;
+    font-weight: bold;
+  }
+
+  .info-line {
+    position: absolute;
+    height: 1px;
+    border-bottom: .25mm solid #000;
+  }
+
+  .bubble {
+    position: absolute;
+    width: 7mm;
+    height: 7mm;
+    border: .4mm solid #333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 9pt;
+    color: #000;
+    background: #fff;
+    transform: translate(-50%,-50%);
+  }
+
+  .bubble.small {
+    width: 6.5mm;
+    height: 6.5mm;
+    font-size: 8pt;
+  }
+
+  .q-text {
+    position: absolute;
+    font-size: 9pt;
+    font-weight: bold;
+    color: #000;
+    transform: translate(-50%,-50%);
+  }
+
+  .section-label {
+    position: absolute;
+    font-size: 7pt;
+    color: #444;
+    font-weight: bold;
+    letter-spacing: .2px;
+  }
+
+  .instructions {
+    position: absolute;
+    left: 25mm;
+    top: 267mm;
+    width: 160mm;
+    text-align: center;
+    font-size: 7pt;
+    color: #333;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+    }
+
+    .no-print {
+      display: none;
+    }
+
+    .page {
+      margin: 0;
+      box-shadow: none;
+    }
+  }
+
+  @media screen and (max-width: 800px) {
+    .page {
+      transform-origin: top left;
+    }
+  }
+
+.bubble.filled{background:#111!important;color:#fff!important;border:.7mm solid #000!important;font-weight:bold}
+.name-value{position:absolute;left:51mm;top:36.5mm;font-size:10pt;font-weight:bold;z-index:2}
+.test-label{position:absolute;right:25mm;top:53mm;font-size:7pt;font-weight:bold}
+@media print{.toolbar{display:none}.page{margin:0;box-shadow:none}}
+
+.toolbar{max-width:760px;margin:16px auto;padding:18px;border-radius:12px;text-align:center;color:#eef4ff;background:#0b1220;font-family:Arial,sans-serif}.toolbar button{padding:12px 22px;margin-top:8px;font-size:16px;font-weight:bold;cursor:pointer;background:#4ade80;border:0;border-radius:8px}
+</style></head><body><div class="toolbar"><h2>Standart Optik Test Formları</h2><p>Öğretmenin verdiği formun aynı sayfa yapısı, işaretleri ve baloncuk koordinatları kullanılır. A4 · Dikey · %100.</p><button onclick="window.print()">4 formu yazdır</button></div><section class="page" id="page-0">
+<div class="marker tl"></div><div class="marker tr"></div><div class="marker bl"></div><div class="marker br" aria-label="Yön belirleme dairesi"></div>
+<div class="header"><h1>OPTİK CEVAP FORMU</h1><p>Kutucukları koyu renkli kalemle tamamen doldurun. Her soru için yalnızca bir seçenek işaretleyin.</p></div>
+<div class="info-label" style="left:25mm;top:38mm">Adı Soyadı:</div><div class="info-line" style="left:50mm;top:42mm;width:135mm"></div><div class="name-value">CEVAP ANAHTARI</div>
+<div class="info-label" style="left:25mm;top:53mm">Öğrenci Numarası (9 Hane Kodlayın):</div><div class="section-label" style="left:25mm;top:72mm">NUMARA</div><div class="section-label" style="left:25mm;top:136mm">CEVAPLAR</div>
+<div class="instructions">Optik okuyucu ile tararken üç siyah kareyi ve sağ alttaki içi boş daireyi kadrajın içinde tutun. Kâğıdı katlamayın ve işaretlerin üzerini kapatmayın.</div><div class="test-label">25 soru · tek cevap</div></section><section class="page" id="page-1">
+<div class="marker tl"></div><div class="marker tr"></div><div class="marker bl"></div><div class="marker br" aria-label="Yön belirleme dairesi"></div>
+<div class="header"><h1>OPTİK CEVAP FORMU</h1><p>Kutucukları koyu renkli kalemle tamamen doldurun. Her soru için yalnızca bir seçenek işaretleyin.</p></div>
+<div class="info-label" style="left:25mm;top:38mm">Adı Soyadı:</div><div class="info-line" style="left:50mm;top:42mm;width:135mm"></div><div class="name-value">Aydanur Öksüz</div>
+<div class="info-label" style="left:25mm;top:53mm">Öğrenci Numarası (9 Hane Kodlayın):</div><div class="section-label" style="left:25mm;top:72mm">NUMARA</div><div class="section-label" style="left:25mm;top:136mm">CEVAPLAR</div>
+<div class="instructions">Optik okuyucu ile tararken üç siyah kareyi ve sağ alttaki içi boş daireyi kadrajın içinde tutun. Kâğıdı katlamayın ve işaretlerin üzerini kapatmayın.</div><div class="test-label">25 doğru</div></section><section class="page" id="page-2">
+<div class="marker tl"></div><div class="marker tr"></div><div class="marker bl"></div><div class="marker br" aria-label="Yön belirleme dairesi"></div>
+<div class="header"><h1>OPTİK CEVAP FORMU</h1><p>Kutucukları koyu renkli kalemle tamamen doldurun. Her soru için yalnızca bir seçenek işaretleyin.</p></div>
+<div class="info-label" style="left:25mm;top:38mm">Adı Soyadı:</div><div class="info-line" style="left:50mm;top:42mm;width:135mm"></div><div class="name-value">Kader Gevşek</div>
+<div class="info-label" style="left:25mm;top:53mm">Öğrenci Numarası (9 Hane Kodlayın):</div><div class="section-label" style="left:25mm;top:72mm">NUMARA</div><div class="section-label" style="left:25mm;top:136mm">CEVAPLAR</div>
+<div class="instructions">Optik okuyucu ile tararken üç siyah kareyi ve sağ alttaki içi boş daireyi kadrajın içinde tutun. Kâğıdı katlamayın ve işaretlerin üzerini kapatmayın.</div><div class="test-label">20 doğru · 2 yanlış · 3 boş</div></section><section class="page" id="page-3">
+<div class="marker tl"></div><div class="marker tr"></div><div class="marker bl"></div><div class="marker br" aria-label="Yön belirleme dairesi"></div>
+<div class="header"><h1>OPTİK CEVAP FORMU</h1><p>Kutucukları koyu renkli kalemle tamamen doldurun. Her soru için yalnızca bir seçenek işaretleyin.</p></div>
+<div class="info-label" style="left:25mm;top:38mm">Adı Soyadı:</div><div class="info-line" style="left:50mm;top:42mm;width:135mm"></div><div class="name-value">Asya Şevval Kaynar</div>
+<div class="info-label" style="left:25mm;top:53mm">Öğrenci Numarası (9 Hane Kodlayın):</div><div class="section-label" style="left:25mm;top:72mm">NUMARA</div><div class="section-label" style="left:25mm;top:136mm">CEVAPLAR</div>
+<div class="instructions">Optik okuyucu ile tararken üç siyah kareyi ve sağ alttaki içi boş daireyi kadrajın içinde tutun. Kâğıdı katlamayın ve işaretlerin üzerini kapatmayın.</div><div class="test-label">22 doğru · 3 mükerrer</div></section><script>
+const records=[{"name": "CEVAP ANAHTARI", "no": "000000000", "answers": {0: "A", 1: "B", 2: "C", 3: "D", 4: "E", 5: "A", 6: "B", 7: "C", 8: "D", 9: "E", 10: "A", 11: "B", 12: "C", 13: "D", 14: "E", 15: "A", 16: "B", 17: "C", 18: "D", 19: "E", 20: "A", 21: "B", 22: "C", 23: "D", 24: "E"}, "multi": {}, "desc": "25 soru · tek cevap"}, {"name": "Aydanur Öksüz", "no": "254442023", "answers": {0: "A", 1: "B", 2: "C", 3: "D", 4: "E", 5: "A", 6: "B", 7: "C", 8: "D", 9: "E", 10: "A", 11: "B", 12: "C", 13: "D", 14: "E", 15: "A", 16: "B", 17: "C", 18: "D", 19: "E", 20: "A", 21: "B", 22: "C", 23: "D", 24: "E"}, "multi": {}, "desc": "25 doğru"}, {"name": "Kader Gevşek", "no": "000000001", "answers": {0: "A", 1: "B", 2: "C", 3: "D", 5: "A", 6: "B", 7: "C", 8: "D", 9: "E", 10: "A", 12: "C", 13: "D", 14: "E", 15: "A", 16: "B", 17: "C", 18: "D", 20: "A", 21: "B", 22: "C", 23: "D", 24: "E"}, "multi": {}, "desc": "20 doğru · 2 yanlış · 3 boş"}, {"name": "Asya Şevval Kaynar", "no": "000000002", "answers": {0: "A", 1: "B", 2: "C", 3: "D", 4: "E", 5: "A", 6: "B", 7: "C", 8: "D", 9: "E", 10: "A", 11: "B", 12: "C", 13: "D", 14: "E", 15: "A", 16: "B", 17: "C", 18: "D", 19: "E", 20: "A", 21: "B", 22: "C", 23: "D", 24: "E"}, "multi": {2: ["C", "D"], 10: ["A", "B"], 21: ["B", "C"]}, "desc": "22 doğru · 3 mükerrer"}];
+const options=['A','B','C','D','E'];
+records.forEach((s,index)=>{
+ const page=document.getElementById('page-'+index);
+ // Standart formun orijinal koordinatları: 9 hane x 10 rakam.
+ for(let row=0;row<9;row++)for(let val=0;val<10;val++){
+  const b=document.createElement('div');b.className='bubble';
+  b.style.left=(60+val*10)+'mm';b.style.top=(62+row*8)+'mm';b.textContent=val;
+  if(Number(s.no[row])===val)b.classList.add('filled');page.appendChild(b);
+ }
+ const starts=[25,82.5,140];
+ for(let q=0;q<25;q++){
+  const col=Math.floor(q/10),row=q%10,startX=starts[col],y=145+row*13;
+  const label=document.createElement('div');label.className='q-text';label.style.left=(startX-2)+'mm';label.style.top=y+'mm';label.textContent=(q+1)+'.';page.appendChild(label);
+  for(let o=0;o<5;o++){
+   const b=document.createElement('div');b.className='bubble small';b.style.left=(startX+6+o*9)+'mm';b.style.top=y+'mm';b.textContent=options[o];
+   const marked=(s.multi[q]||[]).includes(options[o]) || s.answers[q]===options[o];
+   if(marked)b.classList.add('filled');page.appendChild(b);
+  }
+ }
+});
+</script></body></html>
